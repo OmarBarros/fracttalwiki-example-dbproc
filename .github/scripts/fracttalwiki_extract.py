@@ -238,7 +238,7 @@ def main() -> int:
         "extractor_prompt_v": PROMPT_V,
     }
 
-    with httpx.Client(timeout=30.0) as http:
+    with httpx.Client(timeout=90.0) as http:
         r = http.post(
             f"{wiki_url}/ingest/github-action",
             json=payload,
